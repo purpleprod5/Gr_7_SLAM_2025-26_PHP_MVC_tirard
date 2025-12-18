@@ -1,0 +1,522 @@
+CRITICAL - 2025-09-09 14:27:52 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH/CodeIgniter.php on line 246.
+ 1 SYSTEMPATH/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(67): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-09-09 14:27:52 --> Uncaught Error: Class "Locale" not found in /var/www/igniter/system/Helpers/number_helper.php:136
+Stack trace:
+#0 /var/www/igniter/system/Helpers/number_helper.php(55): format_number()
+#1 /var/www/igniter/system/Debug/BaseExceptionHandler.php(145): number_to_size()
+#2 /var/www/igniter/app/Views/errors/html/error_exception.php(360): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /var/www/igniter/system/Debug/BaseExceptionHandler.php(241): include('...')
+#4 /var/www/igniter/system/Debug/BaseExceptionHandler.php(244): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():235}()
+#5 /var/www/igniter/system/Debug/ExceptionHandler.php(109): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /var/www/igniter/system/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+CodeIgniter\Exceptions\FrameworkException
+The framework needs the following extension(s) installed and loaded: intl.
+#0 /var/www/igniter/system/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+#1 /var/www/igniter/system/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 /var/www/igniter/public/index.php(67): CodeIgniter\CodeIgniter->initialize()
+#3 {main}
+in SYSTEMPATH/Helpers/number_helper.php on line 136.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-09 14:32:42 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH/CodeIgniter.php on line 246.
+ 1 SYSTEMPATH/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(67): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-09-09 14:32:42 --> Uncaught Error: Class "Locale" not found in /var/www/igniter/system/Helpers/number_helper.php:136
+Stack trace:
+#0 /var/www/igniter/system/Helpers/number_helper.php(55): format_number()
+#1 /var/www/igniter/system/Debug/BaseExceptionHandler.php(145): number_to_size()
+#2 /var/www/igniter/app/Views/errors/html/error_exception.php(360): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /var/www/igniter/system/Debug/BaseExceptionHandler.php(241): include('...')
+#4 /var/www/igniter/system/Debug/BaseExceptionHandler.php(244): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():235}()
+#5 /var/www/igniter/system/Debug/ExceptionHandler.php(109): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /var/www/igniter/system/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+CodeIgniter\Exceptions\FrameworkException
+The framework needs the following extension(s) installed and loaded: intl.
+#0 /var/www/igniter/system/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+#1 /var/www/igniter/system/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 /var/www/igniter/public/index.php(67): CodeIgniter\CodeIgniter->initialize()
+#3 {main}
+in SYSTEMPATH/Helpers/number_helper.php on line 136.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-09 14:32:43 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH/CodeIgniter.php on line 246.
+ 1 SYSTEMPATH/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(67): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-09-09 14:32:43 --> Uncaught Error: Class "Locale" not found in /var/www/igniter/system/Helpers/number_helper.php:136
+Stack trace:
+#0 /var/www/igniter/system/Helpers/number_helper.php(55): format_number()
+#1 /var/www/igniter/system/Debug/BaseExceptionHandler.php(145): number_to_size()
+#2 /var/www/igniter/app/Views/errors/html/error_exception.php(360): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /var/www/igniter/system/Debug/BaseExceptionHandler.php(241): include('...')
+#4 /var/www/igniter/system/Debug/BaseExceptionHandler.php(244): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():235}()
+#5 /var/www/igniter/system/Debug/ExceptionHandler.php(109): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /var/www/igniter/system/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+CodeIgniter\Exceptions\FrameworkException
+The framework needs the following extension(s) installed and loaded: intl.
+#0 /var/www/igniter/system/CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+#1 /var/www/igniter/system/CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 /var/www/igniter/public/index.php(67): CodeIgniter\CodeIgniter->initialize()
+#3 {main}
+in SYSTEMPATH/Helpers/number_helper.php on line 136.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-09-09 14:34:51 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 14:34:51 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 14:50:28 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 14:50:28 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 14:55:08 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 14:55:08 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-09 14:57:52 --> Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader
+in SYSTEMPATH/I18n/TimeTrait.php on line 258.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-09 14:58:16 --> Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader
+in SYSTEMPATH/I18n/TimeTrait.php on line 258.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-09-09 14:58:31 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 14:58:31 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:11:29 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:11:29 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:12:24 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:12:24 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:12:53 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:12:53 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-09 15:15:13 --> Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader
+in SYSTEMPATH/I18n/TimeTrait.php on line 258.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-09 15:15:16 --> Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader
+in SYSTEMPATH/I18n/TimeTrait.php on line 258.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-09 15:15:38 --> Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader
+in SYSTEMPATH/I18n/TimeTrait.php on line 258.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-09-09 15:17:08 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:17:08 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:20:42 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:20:42 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:21:16 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:21:16 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:26:21 --> Error connecting to the database: mysqli_sql_exception: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:184
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(184): mysqli->real_connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Connection refused in /var/www/igniter/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /var/www/igniter/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /var/www/igniter/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#3 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#4 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-09 15:26:21 --> Unable to connect to the database.
+Main connection [MySQLi]: Connection refused
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-09 15:28:39 --> mysqli_sql_exception: Table 'gsbv2.T_BILLET' doesn't exist in /var/www/igniter/system/Database/MySQLi/Connection.php:306
+Stack trace:
+#0 /var/www/igniter/system/Database/MySQLi/Connection.php(306): mysqli->query()
+#1 /var/www/igniter/system/Database/BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/igniter/system/Database/BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/igniter/app/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/igniter/app/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+#5 /var/www/igniter/app/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 /var/www/igniter/system/CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 /var/www/igniter/system/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+#8 /var/www/igniter/system/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+#9 /var/www/igniter/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-09 15:28:39 --> Table 'gsbv2.T_BILLET' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 646.
+ 1 APPPATH/Models/Modele.php(38): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Controllers/Controleur.php(56): App\Models\Modele->getBillets()
+ 3 APPPATH/Controllers/Controleur.php(33): App\Controllers\Controleur->accueil()
+ 4 SYSTEMPATH/CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH/CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()

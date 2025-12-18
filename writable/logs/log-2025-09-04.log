@@ -1,0 +1,37 @@
+ERROR - 2025-09-04 12:28:34 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\ap\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\wamp64\www\ap\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('192.168.60.27', 'root', Object(SensitiveParameterValue), 'monblog', 3306, '', 0)
+#1 C:\wamp64\www\ap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\wamp64\www\ap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\wamp64\www\ap\app\Models\Modele.php(38): CodeIgniter\Database\BaseConnection->query('select BIL_ID, ...')
+#4 C:\wamp64\www\ap\app\Controllers\Controleur.php(56): App\Models\Modele->getBillets()
+#5 C:\wamp64\www\ap\app\Controllers\Controleur.php(33): App\Controllers\Controleur->accueil()
+#6 C:\wamp64\www\ap\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\ap\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\ap\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\ap\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\ap\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\wamp64\www\ap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\wamp64\www\ap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\wamp64\www\ap\app\Models\Modele.php(38): CodeIgniter\Database\BaseConnection->query('select BIL_ID, ...')
+#3 C:\wamp64\www\ap\app\Controllers\Controleur.php(56): App\Models\Modele->getBillets()
+#4 C:\wamp64\www\ap\app\Controllers\Controleur.php(33): App\Controllers\Controleur->accueil()
+#5 C:\wamp64\www\ap\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#6 C:\wamp64\www\ap\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#7 C:\wamp64\www\ap\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\ap\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-04 12:28:34 --> Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Modele.php(38): CodeIgniter\Database\BaseConnection->query('select BIL_ID, BIL_TITRE, BIL_DATE from T_BILLET order by BIL_ID desc')
+ 3 APPPATH\Controllers\Controleur.php(56): App\Models\Modele->getBillets()
+ 4 APPPATH\Controllers\Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
